@@ -1,8 +1,6 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-// ... rest of the file stays the same
-import React, { useState, useEffect } from 'react';
 import { Home, FileText, Calendar, DollarSign, Camera, Shield, LogOut, Menu, X } from 'lucide-react';
 
 // Logo Component
